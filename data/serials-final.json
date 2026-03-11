@@ -1,0 +1,2267 @@
+{
+  "timestamp": "2026-03-11T19:42:57.444Z",
+  "source": "final_database",
+  "totalSerials": 47,
+  "serialsWithKey": 47,
+  "serialsWithoutKey": 0,
+  "serials": [
+    {
+      "title": "American Classic",
+      "date": "2026-03-01",
+      "tmdb": {
+        "id": 283228,
+        "name": "Американская классика",
+        "original_name": "American Classic",
+        "first_air_date": "2026-03-01",
+        "last_air_date": "2026-03-01",
+        "status": "Returning Series",
+        "vote_average": 0,
+        "vote_count": 0,
+        "number_of_seasons": 1,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6856135,
+          "name": "Эпизод 4",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-03-15",
+          "episode_number": 4,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 1,
+          "show_id": 283228,
+          "still_path": null
+        }
+      },
+      "description": "Ричард Бин переживает грандиозный публичный срыв и возвращается в свой крошечный родной городок и в семейный театр, где он впервые осознал собственную гениальность.",
+      "actors": [
+        "Кевин Клайн",
+        "Jon Tenney",
+        "Лора Линни",
+        "Лен Кариу"
+      ],
+      "genres": [
+        "комедия"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/nQoTcFVB9xO6tLnoSARRViitPQF.jpg",
+      "titleRu": "Американская классика",
+      "networks": [
+        "MGM+"
+      ],
+      "key": "2026-03-01&283228"
+    },
+    {
+      "title": "DTF St. Louis",
+      "date": "2026-03-01",
+      "tmdb": {
+        "id": 206828,
+        "name": "Хочу секса. Сент-Луис",
+        "original_name": "DTF St. Louis",
+        "first_air_date": "2026-03-01",
+        "last_air_date": "2026-03-08",
+        "status": "Returning Series",
+        "vote_average": 4.4,
+        "vote_count": 16,
+        "number_of_seasons": 1,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6893547,
+          "name": "Эпизод 3",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-03-15",
+          "episode_number": 3,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": 60,
+          "season_number": 1,
+          "show_id": 206828,
+          "still_path": null
+        }
+      },
+      "description": "Любовный треугольник между тремя взрослыми людьми, переживающие недуг среднего возраста, приводит к тому, что один из них погибает.",
+      "actors": [
+        "Джейсон Бейтман",
+        "Дэвид Харбор",
+        "Линда Карделлини",
+        "Ричард Дженкинс"
+      ],
+      "genres": [
+        "криминал",
+        "драма"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/4zjXnFTPOFcAD9GZN1alwgKWvZe.jpg",
+      "titleRu": "Хочу секса. Сент-Луис",
+      "networks": [
+        "HBO"
+      ],
+      "key": "2026-03-01&206828"
+    },
+    {
+      "title": "Y: Marshals",
+      "date": "2026-03-01",
+      "tmdb": {
+        "id": 290856,
+        "name": "Йеллоустоун: Маршалы",
+        "original_name": "Marshals",
+        "first_air_date": "2026-03-01",
+        "last_air_date": "2026-03-08",
+        "status": "Returning Series",
+        "vote_average": 8.068,
+        "vote_count": 59,
+        "number_of_seasons": 1,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6942501,
+          "name": "Эпизод 3",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-03-15",
+          "episode_number": 3,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 1,
+          "show_id": 290856,
+          "still_path": null
+        }
+      },
+      "description": "Кейси Даттон, бывший «морской котик», решает оставить ранчо Йеллоустоун и начать службу в рядах маршалов США. Его военная закалка и ковбойская выдержка оказываются незаменимыми в бескрайних просторах Монтаны, где закон часто проверяется на прочность суровой реальностью. Каждая операция напоминает Кейси о цене службы, а психологическое давление лишь усиливает внутренний конфликт.",
+      "actors": [
+        "Люк Граймс",
+        "Логан Маршалл-Грин",
+        "Ариэль Кеббел",
+        "Ash Santos"
+      ],
+      "genres": [
+        "драма"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/faJYIqgKoMDqDhdlvKYkbthkN5B.jpg",
+      "titleRu": "Йеллоустоун: Маршалы",
+      "networks": [
+        "CBS"
+      ],
+      "key": "2026-03-01&290856"
+    },
+    {
+      "title": "Southern Hospitality",
+      "date": "2026-03-04",
+      "tmdb": {
+        "id": 203448,
+        "name": "Southern Hospitality",
+        "original_name": "Southern Hospitality",
+        "first_air_date": "2022-11-28",
+        "last_air_date": "2026-03-04",
+        "status": "Returning Series",
+        "vote_average": 2,
+        "vote_count": 2,
+        "number_of_seasons": 4,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6994951,
+          "name": "Эпизод 2",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-03-11",
+          "episode_number": 2,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": 42,
+          "season_number": 4,
+          "show_id": 203448,
+          "still_path": null
+        }
+      },
+      "description": null,
+      "actors": [
+        "Leva Bonaparte",
+        "Mikel Simmons",
+        "Maddi Reese",
+        "Grace Lilly"
+      ],
+      "genres": [
+        "Реалити-шоу"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/8s2Ks6S8lf5IFl6mqyNtEnalB6r.jpg",
+      "titleRu": null,
+      "networks": [
+        "Bravo"
+      ],
+      "key": "2026-03-04&203448"
+    },
+    {
+      "title": "Ted",
+      "date": "2026-03-05",
+      "tmdb": {
+        "id": 97546,
+        "name": "Тед Лассо",
+        "original_name": "Ted Lasso",
+        "first_air_date": "2020-08-14",
+        "last_air_date": "2023-05-30",
+        "status": "Returning Series",
+        "vote_average": 8.3,
+        "vote_count": 2253,
+        "number_of_seasons": 4,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": null
+      },
+      "description": "Тед Лассо — тренер по американскому футболу, которого нанимают в качестве менеджера английского футбольного клуба. Отсутствие опыта и знаний он компенсирует оптимизмом и харизмой, перед которыми невозможно устоять.",
+      "actors": [
+        "Джейсон Судейкис",
+        "Ханна Уэддингхэм",
+        "Джереми Свифт",
+        "Фил Данстер"
+      ],
+      "genres": [
+        "драма",
+        "комедия"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/htV1GTyatTXJB589hjiqUQPegjd.jpg",
+      "titleRu": "Тед Лассо",
+      "networks": [
+        "Apple TV"
+      ],
+      "key": "2026-03-05&97546"
+    },
+    {
+      "title": "Outlander",
+      "date": "2026-03-06",
+      "tmdb": {
+        "id": 56570,
+        "name": "Чужестранка",
+        "original_name": "Outlander",
+        "first_air_date": "2014-08-09",
+        "last_air_date": "2026-03-06",
+        "status": "Returning Series",
+        "vote_average": 8.179,
+        "vote_count": 2783,
+        "number_of_seasons": 8,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6922709,
+          "name": "Эпизод 2",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-03-13",
+          "episode_number": 2,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 8,
+          "show_id": 56570,
+          "still_path": null
+        }
+      },
+      "description": "Клэр, работавшая медсестрой во время Второй мировой войны, случайно перемещается во времени и попадает в 1743 год. В этом мире, полном приключений, она знакомится с шотландским рыцарем Джейми. У героев завязывается страстный роман, несмотря на то, что сердце Клэр разрывается между двумя мужчинами — Джейми и ее мужем Фрэнком, который остался в другом времени.",
+      "actors": [
+        "Катрина Балф",
+        "Сэм Хьюэн",
+        "Sophie Skelton",
+        "Richard Rankin"
+      ],
+      "genres": [
+        "драма",
+        "НФ и Фэнтези"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/5HdUN4MvDegqDNLAjJDTjFRWfVR.jpg",
+      "titleRu": "Чужестранка",
+      "networks": [
+        "STARZ"
+      ],
+      "key": "2026-03-06&56570"
+    },
+    {
+      "title": "One Piece",
+      "date": "2026-03-10",
+      "tmdb": {
+        "id": 111110,
+        "name": "ONE PIECE. БОЛЬШОЙ КУШ",
+        "original_name": "ONE PIECE",
+        "first_air_date": "2023-08-31",
+        "last_air_date": "2026-03-10",
+        "status": "Returning Series",
+        "vote_average": 8.085,
+        "vote_count": 1526,
+        "number_of_seasons": 3,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": null
+      },
+      "description": "В мире морских путешествий молодой пиратский капитан отправляется со своей командой в путь, чтобы получить титул Короля пиратов и найти мифическое сокровище One Piece.",
+      "actors": [
+        "Иньяки Годой",
+        "Эмили Радд",
+        "Маккэнъю Арата",
+        "Джейкоб Гибсон"
+      ],
+      "genres": [
+        "Боевик и Приключения",
+        "НФ и Фэнтези"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/dlXb9keQKMU5rVlOmmYXdmBHH9f.jpg",
+      "titleRu": "ONE PIECE. БОЛЬШОЙ КУШ",
+      "networks": [
+        "Netflix"
+      ],
+      "key": "2026-03-10&111110"
+    },
+    {
+      "title": "Scarpetta",
+      "date": "2026-03-11",
+      "tmdb": {
+        "id": 240740,
+        "name": "Скарпетта",
+        "original_name": "Scarpetta",
+        "first_air_date": "2026-03-11",
+        "last_air_date": null,
+        "status": "Returning Series",
+        "vote_average": 7.6,
+        "vote_count": 9,
+        "number_of_seasons": 1,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 4965081,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 1,
+          "vote_count": 1,
+          "air_date": "2026-03-11",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "SCPT101",
+          "runtime": 55,
+          "season_number": 1,
+          "show_id": 240740,
+          "still_path": "/eODG8V5FOFNFaY9aJjAtuXUp742.jpg"
+        }
+      },
+      "description": "Доктор Кей Скарпетта — главный судмедэксперт штата Вирджиния. Она блестяще расследует преступления, но не может разобраться с личными отношениями, в том числе с сестрой Дороти, с которой у них немало взаимных обид и тайн.",
+      "actors": [
+        "Николь Кидман",
+        "Джейми Ли Кёртис",
+        "Ариана Дебос",
+        "Бобби Каннавале"
+      ],
+      "genres": [
+        "криминал",
+        "детектив",
+        "драма"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/aRizxhYxXIAPiX1cyW6XJGbb0d3.jpg",
+      "titleRu": "Скарпетта",
+      "networks": [
+        "Prime Video"
+      ],
+      "key": "2026-03-11&240740"
+    },
+    {
+      "title": "The Secret Lives of Mormon Wives",
+      "date": "2026-03-12",
+      "tmdb": {
+        "id": 261102,
+        "name": "The Secret Lives of Mormon Wives",
+        "original_name": "The Secret Lives of Mormon Wives",
+        "first_air_date": "2024-09-06",
+        "last_air_date": "2025-12-04",
+        "status": "Returning Series",
+        "vote_average": 6.8,
+        "vote_count": 33,
+        "number_of_seasons": 4,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6873561,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-03-12",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": 56,
+          "season_number": 4,
+          "show_id": 261102,
+          "still_path": "/3hevgTV82vq5M5WTBhG5T2RM3Ea.jpg"
+        }
+      },
+      "description": null,
+      "actors": [
+        "Whitney Leavitt",
+        "Mikayla Matthews",
+        "Jen Affleck",
+        "Jessi Ngatikaura"
+      ],
+      "genres": [
+        "Реалити-шоу",
+        "документальный"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/aPGMZcStogqNo2tvU7PmNvpMK7y.jpg",
+      "titleRu": null,
+      "networks": [
+        "Hulu"
+      ],
+      "key": "2026-03-12&261102"
+    },
+    {
+      "title": "Virgin River",
+      "date": "2026-03-12",
+      "tmdb": {
+        "id": 88324,
+        "name": "Виргин Ривер",
+        "original_name": "Virgin River",
+        "first_air_date": "2019-12-06",
+        "last_air_date": "2024-12-19",
+        "status": "Returning Series",
+        "vote_average": 7.9,
+        "vote_count": 571,
+        "number_of_seasons": 7,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6824909,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-03-12",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 7,
+          "show_id": 88324,
+          "still_path": null
+        }
+      },
+      "description": "Овдовевшая медсестра Мелинда Монро разрывает связи с прежним окружением и переезжает из Лос-Анджелеса в тихий городок Виргин Ривер в северной Калифорнии, где от мэра Хоуп МакКри получает в распоряжение собственный небольшой дом. Откликнувшись на объявление, она устраивается работать акушеркой и практикующей медсестрой к требовательному врачу Доку Маллинзу, а также заводит отношения с Джеком Шериданом, владельцем местного ресторана-бара и бывшим морским пехотинцем, страдающим посттравматическим стрессовым расстройством...",
+      "actors": [
+        "Александра Брекенридж",
+        "Martin Henderson",
+        "Колин Лоуренс",
+        "Бен Холлингсворт"
+      ],
+      "genres": [
+        "драма"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/79VolZuTNlw9qsjWhTHc2a34K2u.jpg",
+      "titleRu": "Виргин Ривер",
+      "networks": [
+        "Netflix"
+      ],
+      "key": "2026-03-12&88324"
+    },
+    {
+      "title": "Crystal Lake",
+      "date": "2026-03-13",
+      "tmdb": {
+        "id": 213562,
+        "name": "Хрустальное озеро",
+        "original_name": "Crystal Lake",
+        "first_air_date": "",
+        "last_air_date": null,
+        "status": "In Production",
+        "vote_average": 0,
+        "vote_count": 0,
+        "number_of_seasons": 1,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": null
+      },
+      "description": null,
+      "actors": [
+        "Линда Карделлини",
+        "Уильям Кэтлетт",
+        "Devin Kessler",
+        "Cameron Scoggins"
+      ],
+      "genres": [
+        "детектив"
+      ],
+      "poster": null,
+      "titleRu": "Хрустальное озеро",
+      "networks": [
+        "Peacock"
+      ],
+      "key": "2026-03-13&213562"
+    },
+    {
+      "title": "Imperfect Women",
+      "date": "2026-03-18",
+      "tmdb": {
+        "id": 108181,
+        "name": "Неидеальные женщины",
+        "original_name": "Imperfect Women",
+        "first_air_date": "2026-03-17",
+        "last_air_date": null,
+        "status": "Returning Series",
+        "vote_average": 0,
+        "vote_count": 0,
+        "number_of_seasons": 1,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 2402151,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-03-17",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 1,
+          "show_id": 108181,
+          "still_path": null
+        }
+      },
+      "description": "Когда убийство разрушает жизни трех подруг, их многолетний союз подвергается испытаниям, ведь в ходе расследования всплывают шокирующие факты.",
+      "actors": [
+        "Элизабет Мосс",
+        "Керри Вашингтон",
+        "Кейт Мара",
+        "Юэль Киннаман"
+      ],
+      "genres": [
+        "драма",
+        "детектив",
+        "криминал"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/wW7rimhnokiQ8V6ha6VKIwHg8IV.jpg",
+      "titleRu": "Неидеальные женщины",
+      "networks": [
+        "Apple TV"
+      ],
+      "key": "2026-03-18&108181"
+    },
+    {
+      "title": "Invincible",
+      "date": "2026-03-18",
+      "tmdb": {
+        "id": 95557,
+        "name": "НЕПОБЕДИМЫЙ",
+        "original_name": "Invincible",
+        "first_air_date": "2021-03-25",
+        "last_air_date": "2025-03-13",
+        "status": "Returning Series",
+        "vote_average": 8.613,
+        "vote_count": 5310,
+        "number_of_seasons": 5,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6876600,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-03-18",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 4,
+          "show_id": 95557,
+          "still_path": null
+        }
+      },
+      "description": "Когда в 17 лет Марк Грейсон унаследует суперспособности, он присоединяется к своему отцу, став одним из величайших героев Земли. Все его мечты исполнились - пока шокурующее событие не меняет всё.",
+      "actors": [
+        "Стивен Ян",
+        "Сандра О",
+        "Джей Кей Симмонс"
+      ],
+      "genres": [
+        "мультфильм",
+        "НФ и Фэнтези",
+        "Боевик и Приключения",
+        "драма"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/z1Byk7RFBbK3T54E7tsxHGk2vCi.jpg",
+      "titleRu": "НЕПОБЕДИМЫЙ",
+      "networks": [
+        "Prime Video"
+      ],
+      "key": "2026-03-18&95557"
+    },
+    {
+      "title": "The Bachelorette",
+      "date": "2026-03-22",
+      "tmdb": {
+        "id": 1562,
+        "name": "Холостячка",
+        "original_name": "The Bachelorette",
+        "first_air_date": "2003-01-08",
+        "last_air_date": "2024-09-03",
+        "status": "Returning Series",
+        "vote_average": 4.1,
+        "vote_count": 53,
+        "number_of_seasons": 22,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6638208,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-03-22",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 22,
+          "show_id": 1562,
+          "still_path": null
+        }
+      },
+      "description": null,
+      "actors": [
+        "Jesse Palmer",
+        "Taylor Frankie Paul"
+      ],
+      "genres": [
+        "Реалити-шоу"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/jEV79eSzHGX4k5v0ojCmX76amG3.jpg",
+      "titleRu": "Холостячка",
+      "networks": [
+        "ABC"
+      ],
+      "key": "2026-03-22&1562"
+    },
+    {
+      "title": "The Comeback",
+      "date": "2026-03-22",
+      "tmdb": {
+        "id": 1999,
+        "name": "Возвращение",
+        "original_name": "The Comeback",
+        "first_air_date": "2005-06-05",
+        "last_air_date": "2014-12-28",
+        "status": "Returning Series",
+        "vote_average": 7.325,
+        "vote_count": 57,
+        "number_of_seasons": 3,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6917082,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-03-22",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 3,
+          "show_id": 1999,
+          "still_path": null
+        }
+      },
+      "description": "Вэлери Чериш, звезда сит-кома 80-х, пытается вернуться в шоу-бизнес через собственное реалити-шоу и участие в новом телевизионном сериале. Однако большая часть молодых актеров, с которыми она теперь работает, не проявляет никакого уважения к ее прошлой славе.",
+      "actors": [
+        "Лиза Кудроу",
+        "Lance Barber",
+        "Laura Silverman",
+        "Дэмиэн Янг"
+      ],
+      "genres": [
+        "комедия",
+        "драма"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/mYDVwE8vDniLnxNLo2w1zKqZeBr.jpg",
+      "titleRu": "Возвращение",
+      "networks": [
+        "HBO"
+      ],
+      "key": "2026-03-22&1999"
+    },
+    {
+      "title": "Daredevil: Born Again",
+      "date": "2026-03-24",
+      "tmdb": {
+        "id": 202555,
+        "name": "Сорвиголова: Рождённый заново",
+        "original_name": "Daredevil: Born Again",
+        "first_air_date": "2025-03-04",
+        "last_air_date": "2025-04-15",
+        "status": "Returning Series",
+        "vote_average": 8,
+        "vote_count": 665,
+        "number_of_seasons": 2,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6670286,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-03-24",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 2,
+          "show_id": 202555,
+          "still_path": "/cl1OOmpcM16aRYGHbcIhj6AiX9e.jpg"
+        }
+      },
+      "description": "Прошел год с тех пор, как Мэтт Мёрдок расстался со своим амплуа уличного мстителя. Пережив трагедию и почти потеряв веру в правое дело, он решил больше не линчевать убийц в костюме красного дьявола. Старые и новые друзья в лице Карен Пэйдж и Кирстен МакДаффи переживают за Мэтта, и последняя даже хитростью заманивает его к терапевту. Но встряхнуть Мёрдока может лишь один человек во всем Нью-Йорке, и он как раз выходит из тюрьмы. Уилсон Фиск тоже будто отошел от дел — бизнесом управляет хваткая и умная жена Ванесса. Но это не значит, что Кингпин лишен амбиций. Напротив, он не оставляет надежды сделать свой город лучше и теперь целится в мэры. Первым же делом он собирается объявить всех мстителей вне закона, и, к ужасу Мэтта, набирает сторонников. Шокированный тем, как быстро жители Адской кухни забыли о преступлениях Фиска, Мёрдок решает присматривать за своим вечным врагом. Обойдется ли он одним лишь законом в этот раз, или костюм скоро снова ему пригодится?..",
+      "actors": [
+        "Чарли Кокс",
+        "Винсент Д'Онофрио",
+        "Маргарита Левиева",
+        "Уилсон Бетел"
+      ],
+      "genres": [
+        "драма",
+        "криминал"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/bs9hl2lvxu7qgioMpdawAYqkl1N.jpg",
+      "titleRu": "Сорвиголова: Рождённый заново",
+      "networks": [
+        "Disney+"
+      ],
+      "key": "2026-03-24&202555"
+    },
+    {
+      "title": "Heartbreak High",
+      "date": "2026-03-25",
+      "tmdb": {
+        "id": 158154,
+        "name": "Школа разбитых сердец",
+        "original_name": "Heartbreak High",
+        "first_air_date": "2022-09-14",
+        "last_air_date": "2024-04-11",
+        "status": "Returning Series",
+        "vote_average": 7.1,
+        "vote_count": 150,
+        "number_of_seasons": 3,
+        "origin_country": [
+          "AU"
+        ],
+        "next_episode_to_air": {
+          "id": 6953422,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-03-25",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 3,
+          "show_id": 158154,
+          "still_path": null
+        }
+      },
+      "description": "На стене школы Хартли-Хай появляется рисунок, раскрывающий тайные связи школьников. Став изгоем, его автор, Эмери, сталкивается с неприятными последствиями такого разоблачения.",
+      "actors": [
+        "Ayesha Madon",
+        "James Majoos",
+        "Brodie Townsend",
+        "Chloé Hayden"
+      ],
+      "genres": [
+        "драма"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/kCqCON0xfUO0IrcUgpdtKJ1pFwB.jpg",
+      "titleRu": "Школа разбитых сердец",
+      "networks": [
+        "Netflix"
+      ],
+      "key": "2026-03-25&158154"
+    },
+    {
+      "title": "Something Very Bad is Going to Happen",
+      "date": "2026-03-26",
+      "tmdb": {
+        "id": 259265,
+        "name": "Что‑то очень плохое должно случиться",
+        "original_name": "Something Very Bad Is Going to Happen",
+        "first_air_date": "2026-03-26",
+        "last_air_date": null,
+        "status": "Returning Series",
+        "vote_average": 0,
+        "vote_count": 0,
+        "number_of_seasons": 1,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6834970,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-03-26",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 1,
+          "show_id": 259265,
+          "still_path": null
+        }
+      },
+      "description": null,
+      "actors": [
+        "Камила Морроун",
+        "Adam DiMarco",
+        "Дженнифер Джейсон Ли"
+      ],
+      "genres": [
+        "драма",
+        "детектив"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/gOWjL0D7JAn25SIy1eERHg9EOXD.jpg",
+      "titleRu": "Что‑то очень плохое должно случиться",
+      "networks": [
+        "Netflix"
+      ],
+      "key": "2026-03-26&259265"
+    },
+    {
+      "title": "For All Mankind",
+      "date": "2026-03-27",
+      "tmdb": {
+        "id": 87917,
+        "name": "Ради всего человечества",
+        "original_name": "For All Mankind",
+        "first_air_date": "2019-11-01",
+        "last_air_date": "2024-01-11",
+        "status": "Returning Series",
+        "vote_average": 7.7,
+        "vote_count": 873,
+        "number_of_seasons": 5,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6872522,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-03-26",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 5,
+          "show_id": 87917,
+          "still_path": null
+        }
+      },
+      "description": "Действие разворачивается в альтернативной реальности. 26 июня 1969 года США проиграли космическую гонку СССР: космонавт Алексей Леонов водрузил на лунной поверхности красное знамя, после чего многие проекты NASA сворачиваются. Но американцы не собираются сдаваться, и решают снова бросить вызов Советскому Союзу, чтобы утвердить своё превосходство в космосе.",
+      "actors": [
+        "Юэль Киннаман",
+        "Тоби Кеббелл",
+        "Эди Гатеги",
+        "Синти Ву"
+      ],
+      "genres": [
+        "драма",
+        "НФ и Фэнтези",
+        "Война и Политика"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/iLbhOpEHqNjMQUQPX6a7JALsiO7.jpg",
+      "titleRu": "Ради всего человечества",
+      "networks": [
+        "Apple TV"
+      ],
+      "key": "2026-03-27&87917"
+    },
+    {
+      "title": "The Valley",
+      "date": "2026-04-01",
+      "tmdb": {
+        "id": 247758,
+        "name": "The Valley",
+        "original_name": "The Valley",
+        "first_air_date": "2024-03-19",
+        "last_air_date": "2025-08-12",
+        "status": "Returning Series",
+        "vote_average": 7.9,
+        "vote_count": 8,
+        "number_of_seasons": 3,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6960394,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-04-01",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 3,
+          "show_id": 247758,
+          "still_path": null
+        }
+      },
+      "description": null,
+      "actors": [],
+      "genres": [
+        "Реалити-шоу"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/cs4oawKduoLgFUeV3mVvkQxYxbg.jpg",
+      "titleRu": null,
+      "networks": [
+        "Bravo"
+      ],
+      "key": "2026-04-01&247758"
+    },
+    {
+      "title": "XO Kitty",
+      "date": "2026-04-02",
+      "tmdb": {
+        "id": 195670,
+        "name": "Целую, Китти",
+        "original_name": "XO, Kitty",
+        "first_air_date": "2023-05-18",
+        "last_air_date": "2025-01-16",
+        "status": "Returning Series",
+        "vote_average": 8.057,
+        "vote_count": 583,
+        "number_of_seasons": 3,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6940007,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-04-02",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 3,
+          "show_id": 195670,
+          "still_path": null
+        }
+      },
+      "description": "По зову сердца сваха Китти направляется в элитную среднюю школу в Сеуле. Там она узнает, что жизнь, любовь и семья гораздо сложнее, чем она себе представляла.",
+      "actors": [
+        "Анна Кэткарт",
+        "Чхве Мин Ён",
+        "Gia Kim",
+        "이상헌"
+      ],
+      "genres": [
+        "комедия",
+        "драма"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/2iHQDv0RJCPyLcBR6qgGx3wFZK5.jpg",
+      "titleRu": "Целую, Китти",
+      "networks": [
+        "Netflix"
+      ],
+      "key": "2026-04-02&195670"
+    },
+    {
+      "title": "Your Friends and Neighbors",
+      "date": "2026-04-03",
+      "tmdb": {
+        "id": 241609,
+        "name": "Друзья и соседи",
+        "original_name": "Your Friends & Neighbors",
+        "first_air_date": "2025-04-10",
+        "last_air_date": "2025-05-29",
+        "status": "Returning Series",
+        "vote_average": 7.399,
+        "vote_count": 174,
+        "number_of_seasons": 2,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6736953,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-04-02",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 2,
+          "show_id": 241609,
+          "still_path": null
+        }
+      },
+      "description": "После внезапного развода и потери работы крупный финансист начинает грабить богатых соседей, чтобы удержаться на плаву. Кражи у людей из того же социального слоя странным образом ободряют его, но постепенно он запутывается в смертоносной паутине.",
+      "actors": [
+        "Джон Хэмм",
+        "Аманда Пит",
+        "Лена Холл",
+        "Джеймс Марсден"
+      ],
+      "genres": [
+        "драма",
+        "криминал"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/fYiHS4VV0LZMMX6T4wtxwPTIgyE.jpg",
+      "titleRu": "Друзья и соседи",
+      "networks": [
+        "Apple TV"
+      ],
+      "key": "2026-04-03&241609"
+    },
+    {
+      "title": "The Real Housewives of Atlanta",
+      "date": "2026-04-05",
+      "tmdb": {
+        "id": 17380,
+        "name": "Настоящие домохозяйки Атланты",
+        "original_name": "The Real Housewives of Atlanta",
+        "first_air_date": "2008-10-07",
+        "last_air_date": "2025-07-27",
+        "status": "Returning Series",
+        "vote_average": 5.9,
+        "vote_count": 123,
+        "number_of_seasons": 17,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6982269,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-04-05",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 17,
+          "show_id": 17380,
+          "still_path": null
+        }
+      },
+      "description": "Перепалки, карьерные ошибки и беспринципные друзья — вот, чем наполнена жизнь начинающего модельера, бывшей «жены футболиста» и их коллег по съемочной площадке.",
+      "actors": [],
+      "genres": [
+        "Реалити-шоу"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/h5HYOsyc1sJQYjqevaWEaLRjd6E.jpg",
+      "titleRu": "Настоящие домохозяйки Атланты",
+      "networks": [
+        "Bravo"
+      ],
+      "key": "2026-04-05&17380"
+    },
+    {
+      "title": "The Boys",
+      "date": "2026-04-08",
+      "tmdb": {
+        "id": 76479,
+        "name": "Пацаны",
+        "original_name": "The Boys",
+        "first_air_date": "2019-07-25",
+        "last_air_date": "2024-07-18",
+        "status": "Returning Series",
+        "vote_average": 8.438,
+        "vote_count": 11655,
+        "number_of_seasons": 5,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 5788295,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-04-08",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 5,
+          "show_id": 76479,
+          "still_path": null
+        }
+      },
+      "description": "События разворачивается в 2000-е в мире, где существуют супергерои. Именно они являются настоящими звёздами, которых все знают и обожают. Но за идеальным фасадом скрывается гораздо более мрачный мир наркотиков и секса, а большинство героев в жизни не самые приятные люди. Для контроля за супергероями ЦРУ создаёт специальный отряд, неофициально известный как «Пацаны», суровые члены которого всегда готовы поставить зазнавшегося героя на место самым жестоким способом.",
+      "actors": [
+        "Карл Урбан",
+        "Джек Куэйд",
+        "Энтони Старр",
+        "Эрин Мориарти"
+      ],
+      "genres": [
+        "НФ и Фэнтези",
+        "Боевик и Приключения"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/3NqlBDpWI83TgQ9nmeFwTVxEmtZ.jpg",
+      "titleRu": "Пацаны",
+      "networks": [
+        "Prime Video"
+      ],
+      "key": "2026-04-08&76479"
+    },
+    {
+      "title": "The Miniature Wife",
+      "date": "2026-04-09",
+      "tmdb": {
+        "id": 250220,
+        "name": "Миниатюрная жена",
+        "original_name": "The Miniature Wife",
+        "first_air_date": "2026-04-09",
+        "last_air_date": null,
+        "status": "Returning Series",
+        "vote_average": 0,
+        "vote_count": 0,
+        "number_of_seasons": 1,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 5234359,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-04-09",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 1,
+          "show_id": 250220,
+          "still_path": null
+        }
+      },
+      "description": "Высококонцептуальная семейная комедийная драма, исследующая расстановку сил между супругами Линди и Лесом. После технологической аварии, которая провоцирует полный кризис в их отношениях, они начинают борьбу за превосходство друг над другом.",
+      "actors": [
+        "Элизабет Бэнкс",
+        "Мэттью Макфэдьен",
+        "Zoe Lister-Jones",
+        "Sofia Rosinsky"
+      ],
+      "genres": [
+        "драма",
+        "комедия"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/99SkFAS3S3iOtnplwH0byFUMiHK.jpg",
+      "titleRu": "Миниатюрная жена",
+      "networks": [
+        "Peacock"
+      ],
+      "key": "2026-04-09&250220"
+    },
+    {
+      "title": "Euphoria",
+      "date": "2026-04-12",
+      "tmdb": {
+        "id": 85552,
+        "name": "Эйфория",
+        "original_name": "Euphoria",
+        "first_air_date": "2019-06-16",
+        "last_air_date": "2022-02-27",
+        "status": "Returning Series",
+        "vote_average": 8.284,
+        "vote_count": 10328,
+        "number_of_seasons": 3,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6847931,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-04-12",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 3,
+          "show_id": 85552,
+          "still_path": null
+        }
+      },
+      "description": "Группа старшеклассников исследует любовь и дружбу в мире наркотиков, секса, травм и социальных сетей.",
+      "actors": [
+        "Зендея",
+        "Хантер Шефер",
+        "Сидни Суини",
+        "Джейкоб Элорди"
+      ],
+      "genres": [
+        "драма"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/tLbZX8mhOe56vmKETzCkiTKGo5X.jpg",
+      "titleRu": "Эйфория",
+      "networks": [
+        "HBO"
+      ],
+      "key": "2026-04-12&85552"
+    },
+    {
+      "title": "Margo's Got Money Troubles",
+      "date": "2026-04-15",
+      "tmdb": {
+        "id": 245318,
+        "name": "У Марго проблемы с деньгами",
+        "original_name": "Margo's Got Money Troubles",
+        "first_air_date": "2026-04-14",
+        "last_air_date": null,
+        "status": "In Production",
+        "vote_average": 0,
+        "vote_count": 0,
+        "number_of_seasons": 1,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 5119022,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-04-14",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 1,
+          "show_id": 245318,
+          "still_path": null
+        }
+      },
+      "description": "Начинающая писательница Марго Миллет беременеет, что вынуждает ее бросить колледж и ввергает в финансовый крах. Но когда появляется ее отец, бывший профессиональный рестлер, живущий вдали от нее, Марго находит неожиданный способ извлечь выгоду из своего таланта к повествованию.",
+      "actors": [
+        "Эль Фэннинг",
+        "Николь Кидман",
+        "Мишель Пфайффер",
+        "Ник Офферман"
+      ],
+      "genres": [
+        "драма",
+        "комедия"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/kMb8hCou8RZf7uXE1rTE8ZDgcvg.jpg",
+      "titleRu": "У Марго проблемы с деньгами",
+      "networks": [
+        "Apple TV"
+      ],
+      "key": "2026-04-15&245318"
+    },
+    {
+      "title": "Beef",
+      "date": "2026-04-16",
+      "tmdb": {
+        "id": 154385,
+        "name": "Грызня",
+        "original_name": "BEEF",
+        "first_air_date": "2023-04-06",
+        "last_air_date": "2023-04-06",
+        "status": "Returning Series",
+        "vote_average": 7.739,
+        "vote_count": 859,
+        "number_of_seasons": 2,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6824670,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-04-16",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 2,
+          "show_id": 154385,
+          "still_path": null
+        }
+      },
+      "description": "Дорожный конфликт между неудачливым подрядчиком и недовольной жизнью предпринимательницей приводит к вражде, в которой проявляются их самые темные порывы.",
+      "actors": [
+        "Чарльз Мелтон",
+        "Кейли Спэни",
+        "Оскар Айзек",
+        "Кэри Маллиган"
+      ],
+      "genres": [
+        "комедия",
+        "драма"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/iEkjeicnEvKSX3zPJdQJaRl7diV.jpg",
+      "titleRu": "Грызня",
+      "networks": [
+        "Netflix"
+      ],
+      "key": "2026-04-16&154385"
+    },
+    {
+      "title": "From",
+      "date": "2026-04-19",
+      "tmdb": {
+        "id": 124364,
+        "name": "Извне",
+        "original_name": "FROM",
+        "first_air_date": "2022-02-20",
+        "last_air_date": "2024-11-24",
+        "status": "Returning Series",
+        "vote_average": 8.153,
+        "vote_count": 2438,
+        "number_of_seasons": 4,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6883692,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-04-19",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 4,
+          "show_id": 124364,
+          "still_path": null
+        }
+      },
+      "description": "Затерянный в лесу американский городок пленяет каждого, кому не посчастливилось проехать его по пути — покинуть это место оказывается буквально невозможно. Днем невольные жители пытаются выстроить подобие нормального быта и найти способ выбраться, а по ночам спасаются от пугающих обитателей леса, которые приходят навестить горожан, как только заходит солнце.",
+      "actors": [
+        "Гарольд Перрино",
+        "Каталина Сандино Морено",
+        "Эйон Бэйли",
+        "Pegah Ghafoori"
+      ],
+      "genres": [
+        "детектив",
+        "драма",
+        "НФ и Фэнтези"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/bBk5fnZipHd3Zwn3nz6faZyzl8U.jpg",
+      "titleRu": "Извне",
+      "networks": [
+        "Epix",
+        "MGM+"
+      ],
+      "key": "2026-04-19&124364"
+    },
+    {
+      "title": "Sullivan's Crossing",
+      "date": "2026-04-20",
+      "tmdb": {
+        "id": 211564,
+        "name": "Перекресток Салливанов",
+        "original_name": "Sullivan's Crossing",
+        "first_air_date": "2023-03-19",
+        "last_air_date": "2025-06-22",
+        "status": "Returning Series",
+        "vote_average": 8.3,
+        "vote_count": 49,
+        "number_of_seasons": 4,
+        "origin_country": [
+          "CA"
+        ],
+        "next_episode_to_air": {
+          "id": 6985344,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-03-22",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 4,
+          "show_id": 211564,
+          "still_path": null
+        }
+      },
+      "description": "Идеально спланированная жизнь нейрохирурга Мэгги Салливан переворачивается с ног на голову, когда девушка попадает в скандал. В результате Мэгги оставляет свою жизнь в Бостоне и находит убежище в доме своего детства в Новой Шотландии, где ей предстоит разобраться со своим трудным настоящим и болезненным прошлым.",
+      "actors": [
+        "Morgan Kohan",
+        "Чад Майкл Мюррей",
+        "Том Джексон",
+        "Andrea Menard"
+      ],
+      "genres": [
+        "драма"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/joc7mDOlkUWTx0K95ER93Pcy1px.jpg",
+      "titleRu": "Перекресток Салливанов",
+      "networks": [
+        "CTV"
+      ],
+      "key": "2026-04-20&211564"
+    },
+    {
+      "title": "Criminal Record",
+      "date": "2026-04-22",
+      "tmdb": {
+        "id": 204490,
+        "name": "Криминальное прошлое",
+        "original_name": "Criminal Record",
+        "first_air_date": "2024-01-10",
+        "last_air_date": "2024-02-21",
+        "status": "Returning Series",
+        "vote_average": 6.953,
+        "vote_count": 116,
+        "number_of_seasons": 2,
+        "origin_country": [
+          "GB"
+        ],
+        "next_episode_to_air": {
+          "id": 6893628,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-04-22",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 2,
+          "show_id": 204490,
+          "still_path": null
+        }
+      },
+      "description": "В центре Лондона анонимный телефонный звонок побуждает двух блестящих детективов — молодую женщину на начальном этапе карьеры и человека со связями, желающего защитить свое наследие, — начать борьбу за исправление старой судебной ошибки.",
+      "actors": [
+        "Питер Капальди",
+        "Куш Джамбо",
+        "Зои Уонамейкер",
+        "Cathy Tyson"
+      ],
+      "genres": [
+        "криминал",
+        "драма"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/4yGIGzDhuXKEP7bIvBrtIsGJY8V.jpg",
+      "titleRu": "Криминальное прошлое",
+      "networks": [
+        "Apple TV"
+      ],
+      "key": "2026-04-22&204490"
+    },
+    {
+      "title": "Running Point",
+      "date": "2026-04-23",
+      "tmdb": {
+        "id": 244623,
+        "name": "Самый ценный игрок",
+        "original_name": "Running Point",
+        "first_air_date": "2025-02-27",
+        "last_air_date": "2025-02-27",
+        "status": "Returning Series",
+        "vote_average": 7.2,
+        "vote_count": 113,
+        "number_of_seasons": 2,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6990143,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-04-23",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 2,
+          "show_id": 244623,
+          "still_path": null
+        }
+      },
+      "description": "Бывшую тусовщицу внезапно назначают руководительницей баскетбольной команды, которой владеет её семья. Теперь героине предстоит доказать, что она — настоящая бизнес-леди.",
+      "actors": [
+        "Кейт Хадсон",
+        "Бренда Сонг",
+        "Скотт Макартур",
+        "Дрю Тервер"
+      ],
+      "genres": [
+        "комедия"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/q8KnHFt3igvQXKYDLtfERSYAY7F.jpg",
+      "titleRu": "Самый ценный игрок",
+      "networks": [
+        "Netflix"
+      ],
+      "key": "2026-04-23&244623"
+    },
+    {
+      "title": "Widow's Bay",
+      "date": "2026-04-29",
+      "tmdb": {
+        "id": 270476,
+        "name": "Widow's Bay",
+        "original_name": "Widow's Bay",
+        "first_air_date": "2026-04-28",
+        "last_air_date": null,
+        "status": "In Production",
+        "vote_average": 0,
+        "vote_count": 0,
+        "number_of_seasons": 1,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 5577631,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-04-28",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 1,
+          "show_id": 270476,
+          "still_path": null
+        }
+      },
+      "description": null,
+      "actors": [
+        "Мэттью Риз",
+        "Стивен Рут",
+        "Kate O'Flynn",
+        "Kevin Carroll"
+      ],
+      "genres": [
+        "комедия",
+        "драма",
+        "детектив"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/dhW8a0YRhBdrpS9eIhtspED2sB4.jpg",
+      "titleRu": null,
+      "networks": [
+        "Apple TV"
+      ],
+      "key": "2026-04-29&270476"
+    },
+    {
+      "title": "M.I.A.",
+      "date": "2026-05-07",
+      "tmdb": {
+        "id": 262388,
+        "name": "M.I.A.",
+        "original_name": "M.I.A.",
+        "first_air_date": "2026-05-07",
+        "last_air_date": null,
+        "status": "In Production",
+        "vote_average": 0,
+        "vote_count": 0,
+        "number_of_seasons": 1,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6061110,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-05-07",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 1,
+          "show_id": 262388,
+          "still_path": null
+        }
+      },
+      "description": null,
+      "actors": [
+        "Шеннон Гизела",
+        "Кэри Элвис",
+        "Danay García",
+        "Brittany Adebumola"
+      ],
+      "genres": [
+        "криминал",
+        "драма"
+      ],
+      "poster": null,
+      "titleRu": null,
+      "networks": [
+        "Peacock"
+      ],
+      "key": "2026-05-07&262388"
+    },
+    {
+      "title": "Good Omens",
+      "date": "2026-05-13",
+      "tmdb": {
+        "id": 71915,
+        "name": "Благие знамения",
+        "original_name": "Good Omens",
+        "first_air_date": "2019-05-31",
+        "last_air_date": "2023-07-28",
+        "status": "Returning Series",
+        "vote_average": 8,
+        "vote_count": 2219,
+        "number_of_seasons": 3,
+        "origin_country": [
+          "GB"
+        ],
+        "next_episode_to_air": {
+          "id": 6960038,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-05-13",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": 90,
+          "season_number": 3,
+          "show_id": 71915,
+          "still_path": null
+        }
+      },
+      "description": "Ангел Азирафель и демон Кроули объединяют усилия, чтобы предотвратить конец света, так как за долгие века успели привыкнуть к жизни на земле.",
+      "actors": [
+        "Майкл Шийн",
+        "Дэвид Теннант",
+        "Миранда Ричардсон",
+        "Нина Сосанья"
+      ],
+      "genres": [
+        "НФ и Фэнтези",
+        "комедия",
+        "драма"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/jltbbEDopUgshm06R19jFB3NZJf.jpg",
+      "titleRu": "Благие знамения",
+      "networks": [
+        "Prime Video"
+      ],
+      "key": "2026-05-13&71915"
+    },
+    {
+      "title": "Rivals",
+      "date": "2026-05-15",
+      "tmdb": {
+        "id": 208921,
+        "name": "Соперники",
+        "original_name": "Rivals",
+        "first_air_date": "2024-10-18",
+        "last_air_date": "2024-10-18",
+        "status": "Returning Series",
+        "vote_average": 7.1,
+        "vote_count": 64,
+        "number_of_seasons": 2,
+        "origin_country": [
+          "GB"
+        ],
+        "next_episode_to_air": {
+          "id": 6920032,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-05-15",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 2,
+          "show_id": 208921,
+          "still_path": null
+        }
+      },
+      "description": "Тони Боддингхэм, управляющий независимой британской телекомпанией, и его сосед Руперт Кемпбелл-Блэк, бывший олимпиец, член парламента и ловелас, постоянно соперничают. Чем дольше длится их конфликт, тем опаснее он становится. Вскоре мужчины втягивают в противостояние своих жен, любовниц, коллег и друзей.",
+      "actors": [
+        "Дэвид Теннант",
+        "Эйдан Тёрнер",
+        "Дэнни Дайер",
+        "Алекс Хэсселл"
+      ],
+      "genres": [
+        "драма"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/yhsnOzc6VVQmC6XWa92G2d3iWuc.jpg",
+      "titleRu": "Соперники",
+      "networks": [
+        "Disney+"
+      ],
+      "key": "2026-05-15&208921"
+    },
+    {
+      "title": "Maximum Pleasure Guaranteed",
+      "date": "2026-05-20",
+      "tmdb": {
+        "id": 285404,
+        "name": "Maximum Pleasure Guaranteed",
+        "original_name": "Maximum Pleasure Guaranteed",
+        "first_air_date": "2026-05-19",
+        "last_air_date": null,
+        "status": "In Production",
+        "vote_average": 0,
+        "vote_count": 0,
+        "number_of_seasons": 1,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6911745,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-05-19",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 1,
+          "show_id": 285404,
+          "still_path": null
+        }
+      },
+      "description": null,
+      "actors": [
+        "Татьяна Маслани",
+        "Джейк Джонсон",
+        "Dolly de Leon",
+        "Чарли Холл"
+      ],
+      "genres": [
+        "комедия"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/iilwP2DLB7GKmg9rBhR3ZwfjogS.jpg",
+      "titleRu": null,
+      "networks": [
+        "Apple TV"
+      ],
+      "key": "2026-05-20&285404"
+    },
+    {
+      "title": "The Four Seasons",
+      "date": "2026-05-28",
+      "tmdb": {
+        "id": 243316,
+        "name": "Четыре времени года",
+        "original_name": "The Four Seasons",
+        "first_air_date": "2025-05-01",
+        "last_air_date": "2025-05-01",
+        "status": "Returning Series",
+        "vote_average": 6.535,
+        "vote_count": 128,
+        "number_of_seasons": 2,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 7007684,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-05-28",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 2,
+          "show_id": 243316,
+          "still_path": null
+        }
+      },
+      "description": "Многолетняя дружба трех супружеских пар оказывается под угрозой из-за развода одной из них — равно как и традиция каждый квартал выбираться вместе на выходные.",
+      "actors": [
+        "Тина Фей",
+        "Стив Карелл",
+        "Колман Доминго",
+        "Эрика Хеннингсен"
+      ],
+      "genres": [
+        "комедия"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/w09XeYl096pwES8riRMZwEA9rnh.jpg",
+      "titleRu": "Четыре времени года",
+      "networks": [
+        "Netflix"
+      ],
+      "key": "2026-05-28&243316"
+    },
+    {
+      "title": "Star City",
+      "date": "2026-05-29",
+      "tmdb": {
+        "id": 252107,
+        "name": "Star City",
+        "original_name": "Star City",
+        "first_air_date": "2026-05-28",
+        "last_air_date": null,
+        "status": "In Production",
+        "vote_average": 0,
+        "vote_count": 0,
+        "number_of_seasons": 1,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6883676,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-05-28",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 1,
+          "show_id": 252107,
+          "still_path": null
+        }
+      },
+      "description": null,
+      "actors": [
+        "Рис Иванс",
+        "Anna Maxwell Martin",
+        "Agnes O'Casey",
+        "Alice Englert"
+      ],
+      "genres": [
+        "НФ и Фэнтези",
+        "драма"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/A7HSew7TGEZjKl0qb0yI2e83esI.jpg",
+      "titleRu": null,
+      "networks": [
+        "Apple TV"
+      ],
+      "key": "2026-05-29&252107"
+    },
+    {
+      "title": "Cape Fear",
+      "date": "2026-06-05",
+      "tmdb": {
+        "id": 277439,
+        "name": "Cape Fear",
+        "original_name": "Cape Fear",
+        "first_air_date": "2026-06-04",
+        "last_air_date": null,
+        "status": "In Production",
+        "vote_average": 0,
+        "vote_count": 0,
+        "number_of_seasons": 1,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 5767197,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-06-04",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 1,
+          "show_id": 277439,
+          "still_path": null
+        }
+      },
+      "description": null,
+      "actors": [
+        "Хавьер Бардем",
+        "Эми Адамс",
+        "Патрик Уилсон",
+        "Си Си Эйч Паундер"
+      ],
+      "genres": [
+        "драма",
+        "криминал"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/2mhTMJPEQDQ3pfuRBc00SprHwn0.jpg",
+      "titleRu": null,
+      "networks": [
+        "Apple TV"
+      ],
+      "key": "2026-06-05&277439"
+    },
+    {
+      "title": "Sweet Magnolias",
+      "date": "2026-06-11",
+      "tmdb": {
+        "id": 102904,
+        "name": "Сладкие магнолии",
+        "original_name": "Sweet Magnolias",
+        "first_air_date": "2020-05-19",
+        "last_air_date": "2025-02-06",
+        "status": "Returning Series",
+        "vote_average": 7.7,
+        "vote_count": 258,
+        "number_of_seasons": 5,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6824907,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-06-11",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 5,
+          "show_id": 102904,
+          "still_path": null
+        }
+      },
+      "description": "Мэдди, Хелен и Дана Сью, подруги из южного городка Серенити, пытаются разобраться с семейными проблемами, отношениями и карьерой, не забывая поддерживать друг друга.",
+      "actors": [
+        "JoAnna Garcia Swisher",
+        "Brooke Elliott",
+        "Heather Headley",
+        "Логан Аллен"
+      ],
+      "genres": [
+        "драма"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/fhBvB92Z1Rp8tcPYogDI5wYsG7d.jpg",
+      "titleRu": "Сладкие магнолии",
+      "networks": [
+        "Netflix"
+      ],
+      "key": "2026-06-11&102904"
+    },
+    {
+      "title": "Power Book III: Raising Kanan",
+      "date": "2026-06-12",
+      "tmdb": {
+        "id": 124394,
+        "name": "Власть в ночном городе. Книга третья: юность Кэнена",
+        "original_name": "Power Book III: Raising Kanan",
+        "first_air_date": "2021-07-18",
+        "last_air_date": "2025-05-16",
+        "status": "Returning Series",
+        "vote_average": 8.1,
+        "vote_count": 201,
+        "number_of_seasons": 4,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": null
+      },
+      "description": null,
+      "actors": [
+        "Mekai Curtis",
+        "Патина Миллер",
+        "Хейли Килгор",
+        "London Brown"
+      ],
+      "genres": [
+        "драма",
+        "криминал"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/goTm4Kyc62c8Mxenz5mQBNwMebE.jpg",
+      "titleRu": "Власть в ночном городе. Книга третья: юность Кэнена",
+      "networks": [
+        "STARZ"
+      ],
+      "key": "2026-06-12&124394"
+    },
+    {
+      "title": "Sugar",
+      "date": "2026-06-19",
+      "tmdb": {
+        "id": 203744,
+        "name": "Шугар",
+        "original_name": "Sugar",
+        "first_air_date": "2024-04-04",
+        "last_air_date": "2024-05-16",
+        "status": "Returning Series",
+        "vote_average": 7.26,
+        "vote_count": 279,
+        "number_of_seasons": 2,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 6900379,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-06-18",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 2,
+          "show_id": 203744,
+          "still_path": null
+        }
+      },
+      "description": "Загадочный частный детектив борется с собственными демонами, расследуя исчезновение любимой внучки голливудского продюсера.",
+      "actors": [
+        "Колин Фаррелл",
+        "Кирби",
+        "Эми Райан",
+        "Деннис Буцикарис"
+      ],
+      "genres": [
+        "драма",
+        "детектив"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/3lezQDqlUbnFfp7PQSpMFLi99qY.jpg",
+      "titleRu": "Шугар",
+      "networks": [
+        "Apple TV"
+      ],
+      "key": "2026-06-19&203744"
+    },
+    {
+      "title": "Elle",
+      "date": "2026-07-01",
+      "tmdb": {
+        "id": 254420,
+        "name": "Elle",
+        "original_name": "Elle",
+        "first_air_date": "2026-07-01",
+        "last_air_date": null,
+        "status": "In Production",
+        "vote_average": 0,
+        "vote_count": 0,
+        "number_of_seasons": 2,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 5996093,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-07-01",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 1,
+          "show_id": 254420,
+          "still_path": null
+        }
+      },
+      "description": null,
+      "actors": [
+        "Lexi Minetree",
+        "Джун Дайан Рафаэль",
+        "Том Эверетт Скотт",
+        "Gabrielle Policano"
+      ],
+      "genres": [
+        "комедия",
+        "драма"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/AuqhQiW9sqRbjfazchuBe0dZr72.jpg",
+      "titleRu": null,
+      "networks": [
+        "Prime Video"
+      ],
+      "key": "2026-07-01&254420"
+    },
+    {
+      "title": "Ted Lasso",
+      "date": "2026-07-01",
+      "tmdb": {
+        "id": 97546,
+        "name": "Тед Лассо",
+        "original_name": "Ted Lasso",
+        "first_air_date": "2020-08-14",
+        "last_air_date": "2023-05-30",
+        "status": "Returning Series",
+        "vote_average": 8.3,
+        "vote_count": 2253,
+        "number_of_seasons": 4,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": null
+      },
+      "description": "Тед Лассо — тренер по американскому футболу, которого нанимают в качестве менеджера английского футбольного клуба. Отсутствие опыта и знаний он компенсирует оптимизмом и харизмой, перед которыми невозможно устоять.",
+      "actors": [
+        "Джейсон Судейкис",
+        "Ханна Уэддингхэм",
+        "Джереми Свифт",
+        "Фил Данстер"
+      ],
+      "genres": [
+        "драма",
+        "комедия"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/htV1GTyatTXJB589hjiqUQPegjd.jpg",
+      "titleRu": "Тед Лассо",
+      "networks": [
+        "Apple TV"
+      ],
+      "key": "2026-07-01&97546"
+    },
+    {
+      "title": "Little House on the Prairie",
+      "date": "2026-07-09",
+      "tmdb": {
+        "id": 283304,
+        "name": "Little House on the Prairie",
+        "original_name": "Little House on the Prairie",
+        "first_air_date": "2026-07-09",
+        "last_air_date": null,
+        "status": "In Production",
+        "vote_average": 0,
+        "vote_count": 0,
+        "number_of_seasons": 1,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 7003496,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-07-09",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 1,
+          "show_id": 283304,
+          "still_path": null
+        }
+      },
+      "description": null,
+      "actors": [
+        "Alice Halsey",
+        "Люк Брейси",
+        "Crosby Fitzgerald",
+        "Skywalker Hughes"
+      ],
+      "genres": [
+        "драма"
+      ],
+      "poster": null,
+      "titleRu": null,
+      "networks": [
+        "Netflix"
+      ],
+      "key": "2026-07-09&283304"
+    },
+    {
+      "title": "Lucky",
+      "date": "2026-07-15",
+      "tmdb": {
+        "id": 278624,
+        "name": "Lucky",
+        "original_name": "Lucky",
+        "first_air_date": "2026-07-14",
+        "last_air_date": null,
+        "status": "Planned",
+        "vote_average": 0,
+        "vote_count": 0,
+        "number_of_seasons": 1,
+        "origin_country": [
+          "US"
+        ],
+        "next_episode_to_air": {
+          "id": 5810122,
+          "name": "Эпизод 1",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-07-14",
+          "episode_number": 1,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 1,
+          "show_id": 278624,
+          "still_path": null
+        }
+      },
+      "description": "Молодая женщина, которая много лет назад оставила преступный мир, в котором выросла, теперь вынуждена в последний раз обратиться к своей тёмной стороне в отчаянной попытке сбежать от прошлого.",
+      "actors": [
+        "Аня Тейлор-Джой",
+        "Аннетт Бенинг",
+        "Тимоти Олифант",
+        "Aunjanue Ellis-Taylor"
+      ],
+      "genres": [
+        "драма",
+        "криминал"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ofCvVm41X2iUwAZ3ErpkldnItLP.jpg",
+      "titleRu": null,
+      "networks": [
+        "Apple TV"
+      ],
+      "key": "2026-07-15&278624"
+    }
+  ]
+}

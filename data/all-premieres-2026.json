@@ -1,0 +1,208 @@
+{
+  "timestamp": "2026-03-11T19:34:48.899Z",
+  "source": "stvplus_consolidated",
+  "year": 2026,
+  "totalPremieres": 47,
+  "statistics": {
+    "april": 14,
+    "august": 0,
+    "december": 0,
+    "july": 4,
+    "june": 4,
+    "march": 19,
+    "may": 6,
+    "november": 0,
+    "october": 0,
+    "september": 0
+  },
+  "allPremieres": [
+    {
+      "title": "American Classic",
+      "date": "2026-03-01"
+    },
+    {
+      "title": "DTF St. Louis",
+      "date": "2026-03-01"
+    },
+    {
+      "title": "Y: Marshals",
+      "date": "2026-03-01"
+    },
+    {
+      "title": "Southern Hospitality",
+      "date": "2026-03-04"
+    },
+    {
+      "title": "Ted",
+      "date": "2026-03-05"
+    },
+    {
+      "title": "Outlander",
+      "date": "2026-03-06"
+    },
+    {
+      "title": "One Piece",
+      "date": "2026-03-10"
+    },
+    {
+      "title": "Scarpetta",
+      "date": "2026-03-11"
+    },
+    {
+      "title": "The Secret Lives of Mormon Wives",
+      "date": "2026-03-12"
+    },
+    {
+      "title": "Virgin River",
+      "date": "2026-03-12"
+    },
+    {
+      "title": "Crystal Lake",
+      "date": "2026-03-13"
+    },
+    {
+      "title": "Imperfect Women",
+      "date": "2026-03-18"
+    },
+    {
+      "title": "Invincible",
+      "date": "2026-03-18"
+    },
+    {
+      "title": "The Bachelorette",
+      "date": "2026-03-22"
+    },
+    {
+      "title": "The Comeback",
+      "date": "2026-03-22"
+    },
+    {
+      "title": "Daredevil: Born Again",
+      "date": "2026-03-24"
+    },
+    {
+      "title": "Heartbreak High",
+      "date": "2026-03-25"
+    },
+    {
+      "title": "Something Very Bad is Going to Happen",
+      "date": "2026-03-26"
+    },
+    {
+      "title": "For All Mankind",
+      "date": "2026-03-27"
+    },
+    {
+      "title": "The Valley",
+      "date": "2026-04-01"
+    },
+    {
+      "title": "XO Kitty",
+      "date": "2026-04-02"
+    },
+    {
+      "title": "Your Friends and Neighbors",
+      "date": "2026-04-03"
+    },
+    {
+      "title": "The Real Housewives of Atlanta",
+      "date": "2026-04-05"
+    },
+    {
+      "title": "The Boys",
+      "date": "2026-04-08"
+    },
+    {
+      "title": "The Miniature Wife",
+      "date": "2026-04-09"
+    },
+    {
+      "title": "Euphoria",
+      "date": "2026-04-12"
+    },
+    {
+      "title": "Margo's Got Money Troubles",
+      "date": "2026-04-15"
+    },
+    {
+      "title": "Beef",
+      "date": "2026-04-16"
+    },
+    {
+      "title": "From",
+      "date": "2026-04-19"
+    },
+    {
+      "title": "Sullivan's Crossing",
+      "date": "2026-04-20"
+    },
+    {
+      "title": "Criminal Record",
+      "date": "2026-04-22"
+    },
+    {
+      "title": "Running Point",
+      "date": "2026-04-23"
+    },
+    {
+      "title": "Widow's Bay",
+      "date": "2026-04-29"
+    },
+    {
+      "title": "M.I.A.",
+      "date": "2026-05-07"
+    },
+    {
+      "title": "Good Omens",
+      "date": "2026-05-13"
+    },
+    {
+      "title": "Rivals",
+      "date": "2026-05-15"
+    },
+    {
+      "title": "Maximum Pleasure Guaranteed",
+      "date": "2026-05-20"
+    },
+    {
+      "title": "The Four Seasons",
+      "date": "2026-05-28"
+    },
+    {
+      "title": "Star City",
+      "date": "2026-05-29"
+    },
+    {
+      "title": "Cape Fear",
+      "date": "2026-06-05"
+    },
+    {
+      "title": "Sweet Magnolias",
+      "date": "2026-06-11"
+    },
+    {
+      "title": "Power Book III: Raising Kanan",
+      "date": "2026-06-12"
+    },
+    {
+      "title": "Sugar",
+      "date": "2026-06-19"
+    },
+    {
+      "title": "Elle",
+      "date": "2026-07-01"
+    },
+    {
+      "title": "Ted Lasso",
+      "date": "2026-07-01"
+    },
+    {
+      "title": "Little House on the Prairie",
+      "date": "2026-07-09"
+    },
+    {
+      "title": "Lucky",
+      "date": "2026-07-15"
+    }
+  ]
+}

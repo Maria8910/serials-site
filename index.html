@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Сериалы 2026 - Премьеры и новые сезоны</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">🎬 Сериалы 2026</h1>
+            <p class="subtitle">Самые ожидаемые премьеры и новые сезоны</p>
+            <p class="subtitle" id="last-update" style="font-size: 0.9rem; margin-top: 0.5rem; opacity: 0.7;"></p>
+        </header>
+
+<div class="selector-container">
+            <div class="selector-header">
+                <label for="serial-select" class="select-label">Выберите сериал:</label>
+                <button id="export-excel-btn" class="export-excel-btn">📥 Выгрузка в Excel</button>
+            </div>
+            <div class="select-wrapper">
+                <select id="serial-select" class="serial-select">
+                    <option value="">-- Выберите сериал --</option>
+                </select>
+                <div class="select-arrow">▼</div>
+            </div>
+            <label class="filter-checkbox">
+                <input type="checkbox" id="filter-current-date">
+                <span>С текущей даты (сегодня -1)</span>
+            </label>
+        </div>
+
+        <div class="serial-card" id="serial-card" style="display: none;">
+            <div class="card-top-section">
+                <div class="poster-container">
+                    <img id="serial-poster" class="serial-poster" src="" alt="Постер сериала" style="display: none;">
+                </div>
+                
+                <div class="top-info-section">
+                    <div class="title-container">
+                        <h2 class="serial-title" id="serial-title"></h2>
+                        <div class="serial-subtitle" id="serial-subtitle"></div>
+                    </div>
+                    
+                    <div class="info-item description-item">
+                        <div class="info-icon">📝</div>
+                        <div class="info-content">
+                            <h3>Описание</h3>
+                            <p id="serial-description"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card-bottom-section">
+                <div class="info-section">
+                    <div class="info-item date-item">
+                        <div class="info-icon">📅</div>
+                        <div class="info-content">
+                            <h3>Дата выхода</h3>
+                            <p id="serial-date"></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item genre-item">
+                        <div class="info-icon">🎪</div>
+                        <div class="info-content">
+                            <h3>Жанр</h3>
+                            <p id="serial-genre"></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item platform-item">
+                        <div class="info-icon">📺</div>
+                        <div class="info-content">
+                            <h3>Платформа</h3>
+                            <p id="serial-platform"></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item seasons-item">
+                        <div class="info-icon">🎬</div>
+                        <div class="info-content">
+                            <h3>Всего сезонов</h3>
+                            <p id="serial-seasons"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="additional-info-section">
+                    <h3 class="additional-info-title">Дополнительная информация</h3>
+                    <a id="tmdb-link" class="tmdb-link" href="#" target="_blank">Страница сериала на TMDB >>></a>
+                    <div class="additional-details">
+                        <div class="info-item premiere-item">
+                            <div class="info-icon">🌍</div>
+                            <div class="info-content">
+                                <h3>Премьера в мире</h3>
+                                <p id="serial-premiere"></p>
+                            </div>
+                        </div>
+                        <div class="info-item country-item">
+                            <div class="info-icon">🌎</div>
+                            <div class="info-content">
+                                <h3>Страна</h3>
+                                <p id="serial-country"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="actors-section">
+                    <div class="info-icon">🎭</div>
+                    <div class="actors-content">
+                        <h3>В главных ролях</h3>
+                        <div class="actors-list" id="actors-list"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="loading" id="loading" style="display: none;">
+            <div class="loading-spinner"></div>
+            <p>Загрузка информации...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="js/export-excel.js"></script>
+</body>
+</html>
