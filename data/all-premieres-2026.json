@@ -1,208 +1,268 @@
 {
-  "timestamp": "2026-03-11T19:34:48.899Z",
+  "timestamp": "2026-07-29T09:03:49.451Z",
   "source": "stvplus_consolidated",
   "year": 2026,
-  "totalPremieres": 47,
+  "totalPremieres": 63,
   "statistics": {
-    "april": 14,
-    "august": 0,
-    "december": 0,
-    "july": 4,
-    "june": 4,
-    "march": 19,
-    "may": 6,
-    "november": 0,
-    "october": 0,
-    "september": 0
+    "august": 10,
+    "december": 1,
+    "july": 14,
+    "november": 3,
+    "october": 24,
+    "september": 11
   },
   "allPremieres": [
-    {
-      "title": "American Classic",
-      "date": "2026-03-01"
-    },
-    {
-      "title": "DTF St. Louis",
-      "date": "2026-03-01"
-    },
-    {
-      "title": "Y: Marshals",
-      "date": "2026-03-01"
-    },
-    {
-      "title": "Southern Hospitality",
-      "date": "2026-03-04"
-    },
-    {
-      "title": "Ted",
-      "date": "2026-03-05"
-    },
-    {
-      "title": "Outlander",
-      "date": "2026-03-06"
-    },
-    {
-      "title": "One Piece",
-      "date": "2026-03-10"
-    },
-    {
-      "title": "Scarpetta",
-      "date": "2026-03-11"
-    },
-    {
-      "title": "The Secret Lives of Mormon Wives",
-      "date": "2026-03-12"
-    },
-    {
-      "title": "Virgin River",
-      "date": "2026-03-12"
-    },
-    {
-      "title": "Crystal Lake",
-      "date": "2026-03-13"
-    },
-    {
-      "title": "Imperfect Women",
-      "date": "2026-03-18"
-    },
-    {
-      "title": "Invincible",
-      "date": "2026-03-18"
-    },
-    {
-      "title": "The Bachelorette",
-      "date": "2026-03-22"
-    },
-    {
-      "title": "The Comeback",
-      "date": "2026-03-22"
-    },
-    {
-      "title": "Daredevil: Born Again",
-      "date": "2026-03-24"
-    },
-    {
-      "title": "Heartbreak High",
-      "date": "2026-03-25"
-    },
-    {
-      "title": "Something Very Bad is Going to Happen",
-      "date": "2026-03-26"
-    },
-    {
-      "title": "For All Mankind",
-      "date": "2026-03-27"
-    },
-    {
-      "title": "The Valley",
-      "date": "2026-04-01"
-    },
-    {
-      "title": "XO Kitty",
-      "date": "2026-04-02"
-    },
-    {
-      "title": "Your Friends and Neighbors",
-      "date": "2026-04-03"
-    },
-    {
-      "title": "The Real Housewives of Atlanta",
-      "date": "2026-04-05"
-    },
-    {
-      "title": "The Boys",
-      "date": "2026-04-08"
-    },
-    {
-      "title": "The Miniature Wife",
-      "date": "2026-04-09"
-    },
-    {
-      "title": "Euphoria",
-      "date": "2026-04-12"
-    },
-    {
-      "title": "Margo's Got Money Troubles",
-      "date": "2026-04-15"
-    },
-    {
-      "title": "Beef",
-      "date": "2026-04-16"
-    },
-    {
-      "title": "From",
-      "date": "2026-04-19"
-    },
-    {
-      "title": "Sullivan's Crossing",
-      "date": "2026-04-20"
-    },
-    {
-      "title": "Criminal Record",
-      "date": "2026-04-22"
-    },
-    {
-      "title": "Running Point",
-      "date": "2026-04-23"
-    },
-    {
-      "title": "Widow's Bay",
-      "date": "2026-04-29"
-    },
-    {
-      "title": "M.I.A.",
-      "date": "2026-05-07"
-    },
-    {
-      "title": "Good Omens",
-      "date": "2026-05-13"
-    },
-    {
-      "title": "Rivals",
-      "date": "2026-05-15"
-    },
-    {
-      "title": "Maximum Pleasure Guaranteed",
-      "date": "2026-05-20"
-    },
-    {
-      "title": "The Four Seasons",
-      "date": "2026-05-28"
-    },
-    {
-      "title": "Star City",
-      "date": "2026-05-29"
-    },
-    {
-      "title": "Cape Fear",
-      "date": "2026-06-05"
-    },
-    {
-      "title": "Sweet Magnolias",
-      "date": "2026-06-11"
-    },
-    {
-      "title": "Power Book III: Raising Kanan",
-      "date": "2026-06-12"
-    },
-    {
-      "title": "Sugar",
-      "date": "2026-06-19"
-    },
     {
       "title": "Elle",
       "date": "2026-07-01"
     },
     {
-      "title": "Ted Lasso",
+      "title": "X-Men 97",
       "date": "2026-07-01"
+    },
+    {
+      "title": "Silo",
+      "date": "2026-07-03"
+    },
+    {
+      "title": "Trying",
+      "date": "2026-07-08"
     },
     {
       "title": "Little House on the Prairie",
       "date": "2026-07-09"
     },
     {
+      "title": "The Five-Star Weekend",
+      "date": "2026-07-09"
+    },
+    {
+      "title": "The Real Housewives of the OC",
+      "date": "2026-07-09"
+    },
+    {
+      "title": "The Westies",
+      "date": "2026-07-12"
+    },
+    {
+      "title": "All American",
+      "date": "2026-07-13"
+    },
+    {
       "title": "Lucky",
       "date": "2026-07-15"
+    },
+    {
+      "title": "Ransom Canyon",
+      "date": "2026-07-23"
+    },
+    {
+      "title": "Star Trek: Strange New Worlds",
+      "date": "2026-07-23"
+    },
+    {
+      "title": "The Walking Dead: Dead City",
+      "date": "2026-07-26"
+    },
+    {
+      "title": "The Ark",
+      "date": "2026-07-29"
+    },
+    {
+      "title": "Special Ops: Lioness",
+      "date": "2026-08-02"
+    },
+    {
+      "title": "The Librarians: The Next Chapter",
+      "date": "2026-08-02"
+    },
+    {
+      "title": "Futurama",
+      "date": "2026-08-03"
+    },
+    {
+      "title": "Sterling Point",
+      "date": "2026-08-05"
+    },
+    {
+      "title": "Ted Lasso",
+      "date": "2026-08-05"
+    },
+    {
+      "title": "My Life With The Walter Boys",
+      "date": "2026-08-06"
+    },
+    {
+      "title": "Reacher",
+      "date": "2026-08-12"
+    },
+    {
+      "title": "Lanterns",
+      "date": "2026-08-16"
+    },
+    {
+      "title": "Outer Banks",
+      "date": "2026-08-20"
+    },
+    {
+      "title": "Dark Matter (AppleTV)",
+      "date": "2026-08-28"
+    },
+    {
+      "title": "The Gentlemen",
+      "date": "2026-09-03"
+    },
+    {
+      "title": "The Paper",
+      "date": "2026-09-09"
+    },
+    {
+      "title": "Slow Horses",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "MobLand",
+      "date": "2026-09-18"
+    },
+    {
+      "title": "Outlander: Blood Of My Blood",
+      "date": "2026-09-18"
+    },
+    {
+      "title": "Doc",
+      "date": "2026-09-22"
+    },
+    {
+      "title": "American Horror Story",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "Animal Control",
+      "date": "2026-09-27"
+    },
+    {
+      "title": "Grimsburg",
+      "date": "2026-09-27"
+    },
+    {
+      "title": "The Simpsons",
+      "date": "2026-09-27"
+    },
+    {
+      "title": "Universal Basic Guys",
+      "date": "2026-09-27"
+    },
+    {
+      "title": "Tracker",
+      "date": "2026-10-04"
+    },
+    {
+      "title": "Y: Marshals",
+      "date": "2026-10-04"
+    },
+    {
+      "title": "FBI",
+      "date": "2026-10-05"
+    },
+    {
+      "title": "FBI: CIA",
+      "date": "2026-10-05"
+    },
+    {
+      "title": "NCIS",
+      "date": "2026-10-06"
+    },
+    {
+      "title": "NCIS: Origins",
+      "date": "2026-10-06"
+    },
+    {
+      "title": "Abbott Elementary",
+      "date": "2026-10-07"
+    },
+    {
+      "title": "Chicago Fire",
+      "date": "2026-10-07"
+    },
+    {
+      "title": "Chicago Med",
+      "date": "2026-10-07"
+    },
+    {
+      "title": "Chicago PD",
+      "date": "2026-10-07"
+    },
+    {
+      "title": "Elsbeth",
+      "date": "2026-10-08"
+    },
+    {
+      "title": "Georgie and Mandy's First Marriage",
+      "date": "2026-10-08"
+    },
+    {
+      "title": "Law and Order",
+      "date": "2026-10-08"
+    },
+    {
+      "title": "Law and Order: SVU",
+      "date": "2026-10-08"
+    },
+    {
+      "title": "Boston Blue",
+      "date": "2026-10-09"
+    },
+    {
+      "title": "Fire Country",
+      "date": "2026-10-09"
+    },
+    {
+      "title": "Sheriff Country",
+      "date": "2026-10-09"
+    },
+    {
+      "title": "Vision Quest",
+      "date": "2026-10-14"
+    },
+    {
+      "title": "911",
+      "date": "2026-10-15"
+    },
+    {
+      "title": "911: Nashville",
+      "date": "2026-10-15"
+    },
+    {
+      "title": "Crystal Lake",
+      "date": "2026-10-15"
+    },
+    {
+      "title": "Grey's Anatomy",
+      "date": "2026-10-15"
+    },
+    {
+      "title": "The Terminal List",
+      "date": "2026-10-21"
+    },
+    {
+      "title": "Happy's Place",
+      "date": "2026-10-23"
+    },
+    {
+      "title": "St. Denis Medical",
+      "date": "2026-11-02"
+    },
+    {
+      "title": "The Lord of the Rings",
+      "date": "2026-11-11"
+    },
+    {
+      "title": "The Good Daughter",
+      "date": "2026-11-12"
+    },
+    {
+      "title": "Harry Potter Live-Action Series",
+      "date": "2026-12-25"
     }
   ]
 }
